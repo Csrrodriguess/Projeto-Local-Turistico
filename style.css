@@ -1,22 +1,14 @@
-*{
-  margin: ;
-  padding: ;
-}
-
 :root {
+  margin: 0;
   font-family: 'Segoe UI','Open Sans', sans-serif;
   line-height: 100%;
-
 }
 
 body
 #page{
   box-sizing:border-box;
   width: 1120px;
-  height: 3062px;
-  padding: 112px;
-  border-radius: 24px;
-  margin:
+  margin: 88px auto 129px;
 }
 
 .overline {
@@ -24,13 +16,99 @@ body
   font-size: 16px;
   line-height: 22px;
 }
+.h2 {
+  color: #e1624f;
+  font-size: 16px;
+  line-height: 2px;
+  margin-top: 64px;
+}
 h1 {
   color: #1b1b1b;
   font-size: 36px;
+  line-height: 8px;
+  margin-top: 24px;
+}
+
+.subtitle {
+  font-size: 16px;
   line-height: 22px;
+  font-style: italic;
+  text-align: center;
+  color: #333;
+  margin-top: 24px;
+  margin-bottom: 40px;
 }
 
 img {
   border-radius: 28px;
   gap: 40px;
+  width: 100%;
+  margin-top: 40px;
+}
+
+h2 {
+  color: #1b1b1b;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #333333;
+  font-size: 16px;
+  margin-bottom: 64px;
+}
+
+h3 {
+  color: #1b1b1b;
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+.h3 {
+  color: #333333;
+  line-height: 16px;
+}
+
+.list {
+  color: #333333;
+  font-size: 16px;
+  font-weight: bold; 
+}
+ ul {
+  color: #0c51a7;
+  font-weight: bold;
+ }
+
+ .list1 {
+  color: #333333;
+  line-height: 16px;
+  font-weight: bold;
+ }
+
+ .item-casal{
+  color: #591b98;
+ }
+ .item-familia{
+  color: #e5245e;
+ }
+ .item-orcamento{
+  color: #e95e10;
+ }
+
+ #description {
+  color: #333333;
+  line-height: 16px;
+  text-align: center;
+  margin-top: 80px;
+ }
+
+ footer {
+  color: #333333;
+  text-align: center;
+ }
+
+footer img {
+  vertical-align: center;
+  width: 1%;
 }
