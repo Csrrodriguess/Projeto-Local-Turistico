@@ -86,16 +86,16 @@ h3 {
   font-weight: bold;
  }
 
- .item-casal{
+ ul li:nth-child(1) {
   color: #591b98;
  }
- .item-familia{
+ ul li:nth-child(2) {
   color: #e5245e;
  }
- .item-orcamento{
+ ul li:nth-child(3) {
   color: #e95e10;
  }
-
+ 
  #description {
   color: #333333;
   line-height: 16px;
